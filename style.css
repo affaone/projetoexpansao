@@ -1,0 +1,441 @@
+/* --- ESTILOS COMPLETOS E UNIFICADOS PARA O SISTEMA CADASTRO --- */
+/* Cor principal: #0072ff (Azul) */
+/* Fundo de Imagem: test.jpg (ou test.jpeg) */
+
+/* --- Configurações Gerais --- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #1c1c1c; /* Fundo escuro */
+  color: #e0e0e0; /* Texto claro */
+}
+
+/* Links e Remover Subtração de Link */
+a {
+  text-decoration: none;
+  color: #0072ff;
+}
+
+a:hover {
+  color: #0056b3; /* Efeito hover azul mais escuro */
+}
+
+/* --- NOVO: HEADER FIXO E ESTILIZADO --- */
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px; /* Altura do header */
+  background-color: rgba(28, 28, 28, 0.85); /* Fundo semi-transparente escuro */
+  backdrop-filter: blur(10px); /* Efeito de vidro */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.header-inner {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0072ff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.logo-container:hover {
+  color: #0056b3;
+}
+
+/* Botões de Navegação */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-buttons .btn-header {
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  color: #e0e0e0;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.btn-header {
+  background: none;
+}
+
+.btn-header:hover {
+  color: #0072ff;
+  border-color: #0072ff;
+}
+
+.btn-primary-action {
+  background-color: #0072ff;
+  color: white !important;
+  border-color: #0072ff !important;
+  box-shadow: 0 4px 10px rgba(0, 114, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-primary-action:hover {
+  background-color: #0056b3;
+  box-shadow: 0 6px 15px rgba(0, 114, 255, 0.4);
+}
+
+.btn-logout {
+  background-color: #dc3545;
+  color: white !important;
+  border-color: #dc3545 !important;
+  border-radius: 8px;
+}
+
+.btn-logout:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+}
+
+/* --- FUNDO GERAL (Imagem com Filtro Escuro) --- */
+.fundo-geral {
+  background-image: url('test.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 100vh;
+  padding-top: 100px;
+  
+}
+.fundo-geral1 {
+  background-image: url('test.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 100vh;
+  padding-top: 5px;
+}
+
+
+.fundo-geral::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ 
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* --- TELA DE BOAS-VINDAS --- */
+.welcome-page-background {
+  background-image: url('test.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.welcome-page-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.welcome-container {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.welcome-container h1 {
+  font-size: 3.5rem;
+  color: white;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.btn-start {
+  display: inline-block;
+  background-color: #fff;
+  color: #0072ff;
+  padding: 15px 50px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-start:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* --- CONTAINERS --- */
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  background: rgba(28, 28, 28, 0.85); /* Fundo transparente escuro */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.container.wide {
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+/* --- TÍTULOS --- */
+h2 {
+  color: #e0e0e0;
+  border-bottom: 2px solid #0072ff;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+h3 {
+  border-bottom: 1px solid #ccc;
+  font-size: 1.2rem;
+  margin-top: 30px;
+  padding-bottom: 5px;
+}
+
+/* --- Formulários e Inputs --- */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #ddd; /* Cor mais clara para os rótulos */
+}
+
+.form-group input[type="text"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #e0e0e0;
+  background-color: #333;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #0072ff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 114, 255, 0.4);
+}
+
+.checkbox-group label {
+  display: block;
+  margin: 10px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.checkbox-group input {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #444;
+  margin: 20px 0;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 15px;
+  background-color: #0072ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+/* --- Tabela (Admin) --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: rgba(28, 28, 28, 0.9); /* Fundo mais escuro */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+}
+
+table th {
+  background-color: #0072ff;
+  color: white;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  padding: 14px 15px;
+}
+
+table td {
+  padding: 12px 15px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #444;
+  vertical-align: top;
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #2c2c2c;
+}
+
+table tr:hover {
+  background-color: #333 !important;
+  transition: background-color 0.2s;
+}
+
+/* --- Mensagens de Feedback (PHP) --- */
+.sucesso {
+  background-color: #28a745;
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #218838;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.erro {
+  background-color: #dc3545;
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #c82333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+/* --- Estilo para o Botão de Remover na Tabela --- */
+/* --- POSICIONAMENTO DOS BOTÕES DE AÇÃO (ABAIXO DA TABELA) --- */
+.table-actions-bottom {
+    display: flex;
+    justify-content: center; /* Centraliza os botões horizontalmente */
+    gap: 15px; /* Espaçamento entre os botões */
+    margin-top: 30px; /* Margem superior para separar da tabela */
+    padding-top: 15px; 
+    border-top: 1px solid #eee; /* Linha sutil acima dos botões */
+}
+
+/* Estilo para botões de ação sutis (Voltar e Sair) */
+.btn-clean {
+    /* Aparência de botão 'Outlined' */
+    background: none;
+    color: #0072ff; 
+    border: 1px solid #0072ff;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn-clean:hover {
+    background-color: #0072ff;
+    color: white; /* Inverte a cor no hover */
+}
+
+.btn-sair {
+    border-color: #dc3545; /* Vermelho para o botão Sair */
+    color: #dc3545;
+}
+
+.btn-sair:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* --- Estilo para o Botão de Remover (Dentro da Tabela) --- */
+.btn-remover {
+    background-color: #dc3545; 
+    color: white;
+    border: none;
+    margin-top: 10px;
+    padding: 10px 12px; /* Ajuste o padding: aumentei um pouco nas laterais */
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    line-height: 1; 
+    white-space: nowrap; /* ESSA É A PROPRIEDADE CHAVE: impede a quebra de linha do texto */
+    display: inline-block; /* Garante que o padding funcione bem e não quebre a linha */
+}
+
+.btn-remover:hover {
+    background-color: #c82333;
+}
+-- */ .welcome-logo-area { 
+  margin-top: 50px;
+  text-align: center; 
+} .logo-footer { 
+  height: 30px;
+   /* Tamanho da logo reduzido */ opacity: 0.9;
+    filter: invert(100%);
+} 
+
+     /* Deixa a logo toda branca para o fundo escuro */ 
+     .logo-text { 
+      font-size: 0.9rem;
+       color: rgba(255, 255, 255, 0.7);
+       /* Cor cinza claro e sutil */ margin-top: 5px;
+        font-weight: 300;
+       }
+
